@@ -1,6 +1,6 @@
 {
   "name": "@ahpio/sandbox-runtime",
-  "version": "0.0.83",
+  "version": "0.0.83-ahpio.1",
   "description": "Anthropic Sandbox Runtime (ASRT) - A general-purpose tool for wrapping security boundaries around arbitrary processes",
   "type": "module",
   "main": "./dist/index.js",
@@ -30,7 +30,7 @@
   "dependencies": {
     "@pondwader/socks5-server": "^1.0.10",
     "commander": "^12.1.0",
-    "node-forge": "^1.4.0",
+    "node-forge": "^1.4.4",
     "zod": "^3.25.0 || ^4.6.6"
   },
   "peerDependencies": {
