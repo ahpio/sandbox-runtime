@@ -26,6 +26,11 @@ A pass merges one upstream release into the `ahpio` branch and releases it. Pass
 - A version with a hyphen goes to `next` and one without goes to `latest`, as `release.yml` decides from the tag.
 - A fork release is tagged `ahpio-v<version>`. The fork holds upstream's tags, and a `v<version>` tag is upstream's commit. `release.yml` refuses any other tag, and a package that is not `@ahpio/sandbox-runtime`.
 
+## Fork fix 1 - 2026-12-12, 0.0.83-ahpio.1
+
+- `node-forge` goes from `^1.4.0` to `^1.4.4`, the fix of its low advisory, so an install that already holds 1.4.3 or older takes the fix. Upstream is still at `v0.0.83`, so this is a fork-only release, under `next`.
+- ahpd pins `0.0.83-ahpio.1` exactly.
+
 ## Pass 1 - 2026-11-22, upstream v0.0.83
 
 - Upstream `v0.0.83` at `0bbebed0aa9a`, which is also upstream `main` on 2026-11-22.
