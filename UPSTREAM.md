@@ -31,6 +31,14 @@ A pass merges one upstream release into the `ahpio` branch and releases it. Pass
 - `node-forge` goes from `^1.4.0` to `^1.4.4`, the fix of its low advisory, so an install that already holds 1.4.3 or older takes the fix. Upstream is still at `v0.0.83`, so this is a fork-only release, under `next`.
 - ahpd pins `0.0.83-ahpio.1` exactly.
 
+## Pass 2 - 2026-12-18, upstream v0.0.84
+
+- Upstream `v0.0.84` at `2569a3f`, which is also upstream `main` on 2026-12-18.
+- Merged in PR #4 as `acaade6`, on top of `0.0.83-ahpio.1` (PR #3). CI was green on all 25 checks.
+- Conflicts: `package.json` and the lockfile kept the fork's name and took `0.0.84-rc.0`. `sandbox-config.ts` kept the fork's `network.enabled` beside upstream's new `network.default`.
+- Gate review: upstream's request rules, `--parent-proxy` and the macOS default-allow profile all sit behind the proxy, which does not start with the gate off. On macOS the gate-off `(allow network*)` follows upstream's `(deny network* ...)`. This was read, not run on macOS.
+- `0.0.84-rc.0` is not yet published.
+
 ## Pass 1 - 2026-11-22, upstream v0.0.83
 
 - Upstream `v0.0.83` at `0bbebed0aa9a`, which is also upstream `main` on 2026-11-22.
