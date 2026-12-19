@@ -37,7 +37,7 @@ A pass merges one upstream release into the `ahpio` branch and releases it. Pass
 - Merged in PR #4 as `acaade6`, on top of `0.0.83-ahpio.1` (PR #3). CI was green on all 25 checks.
 - Conflicts: `package.json` and the lockfile kept the fork's name and took `0.0.84-rc.0`. `sandbox-config.ts` kept the fork's `network.enabled` beside upstream's new `network.default`.
 - Gate review: upstream's request rules, `--parent-proxy` and the macOS default-allow profile all sit behind the proxy, which does not start with the gate off. On macOS the gate-off `(allow network*)` follows upstream's `(deny network* ...)`. This was read, not run on macOS.
-- `0.0.84-rc.0` is on npm under `next`, published with provenance by `release.yml` run 50427992887 from the prerelease `ahpio-v0.0.84-rc.0` on `e25f285`. `latest` is still `0.0.83`. The stable `0.0.84` waits on ahpd's computer suite.
+- `0.0.84-rc.0` is on npm under `next`, published with provenance by `release.yml` run 50427992887 from the prerelease `ahpio-v0.0.84-rc.0` on `e25f285`. `latest` is still `0.0.83`. ahpd's computer suite passed against it (ahpd PR #765, green in CI). The stable `0.0.84` is released from the tag `ahpio-v0.0.84` under `latest`.
 
 ## Pass 1 - 2026-11-22, upstream v0.0.83
 
